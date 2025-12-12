@@ -1,0 +1,31 @@
+============================================================
+DDI PREDICTION MODEL EVALUATION REPORT
+============================================================
+
+OVERALL METRICS:
+Accuracy: 0.4090
+F1-score (macro): 0.2005
+F1-score (weighted): 0.4311
+Precision (weighted): 0.4748
+Recall (weighted): 0.4090
+
+TOP 10 CLASSES BY SAMPLE COUNT:
+  Class 0: Precision=0.619, Recall=0.543, F1=0.579, Support=68523.0
+  Class 14: Precision=0.436, Recall=0.231, F1=0.302, Support=23465.0
+  Class 15: Precision=0.382, Recall=0.318, F1=0.347, Support=13840.0
+  Class 13: Precision=0.304, Recall=0.356, F1=0.328, Support=8806.0
+  Class 12: Precision=0.295, Recall=0.198, F1=0.237, Support=7204.0
+  Class 9: Precision=0.217, Recall=0.293, F1=0.250, Support=3034.0
+  Class 8: Precision=0.157, Recall=0.256, F1=0.195, Support=2668.0
+  Class 17: Precision=0.115, Recall=0.253, F1=0.158, Support=2471.0
+  Class 3: Precision=0.187, Recall=0.407, F1=0.256, Support=1860.0
+  Class 7: Precision=0.152, Recall=0.297, F1=0.201, Support=1723.0
+
+CONFUSION MATRIX SUMMARY:
+  Total misclassifications: 81123
+  Top confused class pairs:
+    14 → 0: 8916 samples
+    0 → 14: 4346 samples
+    0 → 13: 4107 samples
+    0 → 15: 3666 samples
+    15 → 0: 3090 samples
